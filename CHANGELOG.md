@@ -1,3 +1,12 @@
+## [5.7.70](https://github.com/ridedott/eslint-config/compare/v5.7.69...v5.7.70) (2026-12-01)
+
+### Chores
+
+- **deps-dev:** bump globals from 17.13.0 to 17.14.0
+  ([08ba0f64](https://github.com/ridedott/eslint-config/commit/08ba0f643bcc3dce1fd4c7c4d336f505c33544d2))
+- **deps:** bump cross-spawn from 7.0.6 to 7.1.2
+  ([6adbd411](https://github.com/ridedott/eslint-config/commit/6adbd41172c07a4dc7cbc79d76e849a252931188))
+
 ## [5.7.69](https://github.com/ridedott/eslint-config/compare/v5.7.68...v5.7.69) (2026-11-25)
 
 ### Chores
