@@ -1,3 +1,10 @@
+## [5.7.73](https://github.com/ridedott/eslint-config/compare/v5.7.72...v5.7.73) (2026-12-09)
+
+### Chores
+
+- **deps:** bump eslint-plugin-import-x from 4.18.0 to 4.18.1
+  ([a0c20687](https://github.com/ridedott/eslint-config/commit/a0c206876c82488f267eb5498da3fc7c16706712))
+
 ## [5.7.72](https://github.com/ridedott/eslint-config/compare/v5.7.71...v5.7.72) (2026-12-07)
 
 ### Chores
