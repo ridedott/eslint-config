@@ -1,3 +1,16 @@
+## [5.7.74](https://github.com/ridedott/eslint-config/compare/v5.7.73...v5.7.74) (2026-12-14)
+
+### Chores
+
+- **deps-dev:** bump prettier from 3.10.0 to 3.10.1
+  ([8f7e737d](https://github.com/ridedott/eslint-config/commit/8f7e737d6f1d3b0cb332751e6006602c6b46189a))
+- **deps-dev:** bump prettier from 3.9.10 to 3.10.0
+  ([0d08961b](https://github.com/ridedott/eslint-config/commit/0d08961b69db1dd00109272fdb3dee406ea8e932))
+- **deps:** bump @stylistic/eslint-plugin from 5.10.0 to 6.0.0
+  ([c9f20c58](https://github.com/ridedott/eslint-config/commit/c9f20c587530d50a46da3077fc792912edbdb12d))
+- **deps:** bump eslint-plugin-jest from 29.17.0 to 29.17.1
+  ([deb6e1fa](https://github.com/ridedott/eslint-config/commit/deb6e1fab568788703798549d17d1447997b61fa))
+
 ## [5.7.73](https://github.com/ridedott/eslint-config/compare/v5.7.72...v5.7.73) (2026-12-09)
 
 ### Chores
