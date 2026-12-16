@@ -1,3 +1,12 @@
+## [5.7.75](https://github.com/ridedott/eslint-config/compare/v5.7.74...v5.7.75) (2026-12-16)
+
+### Chores
+
+- **deps-dev:** bump lint-staged from 17.6.0 to 17.6.1
+  ([2fd4b7d9](https://github.com/ridedott/eslint-config/commit/2fd4b7d9dd04328ee5ee8656c2bea78efcefec49))
+- **deps:** bump @stylistic/eslint-plugin from 6.0.0 to 6.0.1
+  ([e176ed3e](https://github.com/ridedott/eslint-config/commit/e176ed3e91fd15dd10acfba1f2ded3942f75dc30))
+
 ## [5.7.74](https://github.com/ridedott/eslint-config/compare/v5.7.73...v5.7.74) (2026-12-14)
 
 ### Chores
