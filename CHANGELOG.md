@@ -1,3 +1,12 @@
+## [5.7.76](https://github.com/ridedott/eslint-config/compare/v5.7.75...v5.7.76) (2026-12-16)
+
+### Chores
+
+- **deps-dev:** bump semver from 7.8.5 to 7.8.6
+  ([086e933f](https://github.com/ridedott/eslint-config/commit/086e933f78a1d9fd92c18b0ea2d33149a536adf6))
+- **deps:** bump vite from 8.3.5 to 8.4.4
+  ([ff5f89e5](https://github.com/ridedott/eslint-config/commit/ff5f89e5ca4d16a172098b28f0ca955839bd43d4))
+
 ## [5.7.75](https://github.com/ridedott/eslint-config/compare/v5.7.74...v5.7.75) (2026-12-16)
 
 ### Chores
