@@ -7,7 +7,7 @@
   "dependencies": {
     "@eslint/js": "^10.0.1",
     "@eslint-community/eslint-plugin-eslint-comments": "^4.7.2",
-    "@stylistic/eslint-plugin": "^6.0.0",
+    "@stylistic/eslint-plugin": "^6.0.1",
     "@vitest/eslint-plugin": "^1.6.28",
     "eslint-config-prettier": "^10.1.8",
     "eslint-import-resolver-typescript": "^4.4.5",
