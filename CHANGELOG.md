@@ -1,3 +1,12 @@
+## [5.7.77](https://github.com/ridedott/eslint-config/compare/v5.7.76...v5.7.77) (2026-12-21)
+
+### Chores
+
+- **deps-dev:** bump vitest from 5.1.0 to 5.1.1
+  ([e7908898](https://github.com/ridedott/eslint-config/commit/e790889875ae3fa8389008b49aaaa410125bc396))
+- **deps:** bump ridedott/release-me-action from 3.10.132 to 3.10.133
+  ([1d12dcdf](https://github.com/ridedott/eslint-config/commit/1d12dcdfe6b7973da523a7d25c1aa0feee212a41))
+
 ## [5.7.76](https://github.com/ridedott/eslint-config/compare/v5.7.75...v5.7.76) (2026-12-16)
 
 ### Chores
