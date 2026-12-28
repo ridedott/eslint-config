@@ -1,3 +1,24 @@
+## [5.7.78](https://github.com/ridedott/eslint-config/compare/v5.7.77...v5.7.78) (2026-12-28)
+
+### Chores
+
+- **deps-dev:** bump @commitlint/config-conventional
+  ([be8718e8](https://github.com/ridedott/eslint-config/commit/be8718e8fcafb8ce3f40097b6a5483d1c2b1a608))
+- **deps-dev:** bump @types/node from 22.20.5 to 22.20.7
+  ([7d2c299b](https://github.com/ridedott/eslint-config/commit/7d2c299b6cf4caac7cd95294169c5e63d370d418))
+- **deps-dev:** bump es-toolkit from 1.52.0 to 1.54.0
+  ([c31d13e4](https://github.com/ridedott/eslint-config/commit/c31d13e46722b1b3359b2c3d24f4651eaec41a79))
+- **deps-dev:** bump lint-staged from 17.6.1 to 17.6.2
+  ([57bf3864](https://github.com/ridedott/eslint-config/commit/57bf386415026820546464d2129b482df6ea1ffe))
+- **deps-dev:** bump lint-staged from 17.6.2 to 17.6.3
+  ([4224e553](https://github.com/ridedott/eslint-config/commit/4224e55311022b272723f685db7d2020c7ac2c66))
+- **deps-dev:** bump vitest from 5.1.1 to 5.1.2
+  ([5888b6cf](https://github.com/ridedott/eslint-config/commit/5888b6cfc559c9b451ec5827b0c06bbc6062dc69))
+- **deps:** bump eslint-config-prettier from 10.1.8 to 10.1.9
+  ([279a92c9](https://github.com/ridedott/eslint-config/commit/279a92c9ad87a6a1d5c52ae47de8cdd1a24c8cc5))
+- **deps:** bump eslint-plugin-jest from 29.17.1 to 29.17.2
+  ([886c4c09](https://github.com/ridedott/eslint-config/commit/886c4c092e57fd9d4be21ec0e98c0cd553a47ec1))
+
 ## [5.7.77](https://github.com/ridedott/eslint-config/compare/v5.7.76...v5.7.77) (2026-12-21)
 
 ### Chores
