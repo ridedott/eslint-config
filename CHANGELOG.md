@@ -1,3 +1,10 @@
+## [5.7.80](https://github.com/ridedott/eslint-config/compare/v5.7.79...v5.7.80) (2027-01-01)
+
+### Chores
+
+- **deps:** bump @isaacs/nonrecursive-glob-match from 1.1.0 to 1.1.15
+  ([bd9f4871](https://github.com/ridedott/eslint-config/commit/bd9f4871a2c9a7c746407db5011637dfa02d5e3a))
+
 ## [5.7.79](https://github.com/ridedott/eslint-config/compare/v5.7.78...v5.7.79) (2027-01-01)
 
 ### Chores
