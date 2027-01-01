@@ -1,3 +1,20 @@
+## [5.7.79](https://github.com/ridedott/eslint-config/compare/v5.7.78...v5.7.79) (2027-01-01)
+
+### Chores
+
+- **deps-dev:** bump @commitlint/cli from 21.2.4 to 21.3.0
+  ([28b6af3d](https://github.com/ridedott/eslint-config/commit/28b6af3d00818be58e1a561e8f5538cfc1dcde39))
+- **deps-dev:** bump commitizen from 4.3.2 to 5.0.0
+  ([c1d1a889](https://github.com/ridedott/eslint-config/commit/c1d1a88912e60af6160c348da84dfbf4da7b49ca))
+- **deps-dev:** bump globals from 17.14.0 to 17.15.0
+  ([a0449b86](https://github.com/ridedott/eslint-config/commit/a0449b86ac1509de6b69039be5126a0a15b772fe))
+- **deps-dev:** bump js-yaml from 4.3.2 to 4.3.3
+  ([150cb93f](https://github.com/ridedott/eslint-config/commit/150cb93f265cc3c579e76f08624b9c28d25174a2))
+- **deps:** bump actions/setup-node from 7.1.0 to 7.2.0
+  ([c84c7707](https://github.com/ridedott/eslint-config/commit/c84c77073b316104c063eac4ecb83571a55bfbd8))
+- **deps:** bump ridedott/release-me-action from 3.10.133 to 3.10.134
+  ([8a90d3f7](https://github.com/ridedott/eslint-config/commit/8a90d3f7e9ac44803fe22d206d5b47e144ae00ab))
+
 ## [5.7.78](https://github.com/ridedott/eslint-config/compare/v5.7.77...v5.7.78) (2026-12-28)
 
 ### Chores
